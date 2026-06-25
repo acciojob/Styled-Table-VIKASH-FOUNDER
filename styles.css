@@ -1,1 +1,63 @@
 /* your code */
+/* Document-wide baseline reset */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fcfcfc;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container wrapper to mimic the clean responsive look */
+.table-container {
+    width: 100%;
+    max-width:900px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    overflow: hidden; /* Essential to enforce the rounded corners on child elements */
+}
+
+/* Master Table Styling */
+.stats-table {
+    width: 100%;
+    border-collapse: collapse; /* Collapses adjacent borders together cleanly */
+    background-color: #ffffff;
+    text-align: left;
+}
+
+/* Header Styling (thead) */
+.stats-table thead tr {
+    background-color: #1a5f96; /* Matching deep-blue gaming theme */
+    color: #ffffff;
+}
+
+.stats-table th {
+    padding: 14px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Body Styling (tbody) */
+.stats-table td {
+    padding: 14px 20px;
+    font-size: 14px;
+    color: #444444;
+}
+
+/* Alternating zebra row coloring to match the design snippet */
+.stats-table tbody tr:nth-child(even) {
+    background-color: #e0e0e0; /* Medium gray tint */
+}
+
+.stats-table tbody tr:nth-child(odd) {
+    background-color: #ffffff; /* Stark white tint */
+}
+
+/* Smooth row hover transition for interactive flair */
+.stats-table tbody tr:hover {
+    background-color: #d4e4f7;
+    transition: background-color 0.2s ease;
+}
